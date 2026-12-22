@@ -1,0 +1,9 @@
+*.exe
+*.o
+*.obj
+*.out
+*.tmp
+*.log
+__pycache__/
+.DS_Store
+Thumbs.db
